@@ -10,3 +10,6 @@ Welcome to the ZinZen wiki!
 ## Quotes about managing time and focus  
 **David Allen:** “You can do anything, but not everything.”  
 **Stephen Covey:** “Schedule your priorities.”  
+
+## Quotes about goal orientation  
+**Jamie Mantzel:** "The more they do together, the less their differences matter, because they start seeing each other for what they can do instead of for what they can't. [...] This is something [...] that we've lost to a large degree in our modern culture. [...] **The times things have gone the best is when we were working on some goal together**, because then we would look at each other for what we can do, instead of what we can't."
