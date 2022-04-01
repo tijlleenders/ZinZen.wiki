@@ -1,7 +1,12 @@
 Welcome to the ZinZen wiki!
 
-## Quotes underlining the need for ZinZen 
+## Quotes about collective action
   
 **Mark Burgess:** “How is it that we're so good at technology, and yet so poor at human cooperation?”  
  
 **Julia Trancik:** "Today we see more top-down decision happening. [...] In some other places these top-down policies don't seem to be the way things are moving. [...] Local policy makers are stepping in. [...] but they are covering a smaller area [...] they are representing smaller populations [...]. Then you have a bit more of a coordination challenge. But I don't think all is lost. I do think there are ways in which we could think about and be creative about finding ways to move forward with coordination - to incentivize coordination. **We can use software for [..] solving the collective action problem.** Many people individually would like to make a difference based on mass surveys [...]. Among people with all sorts of different backgrounds and you do see there are some common views. [...] There is a desire to protecting the environment. There is a desire to do something about this problem but each person can feel powerless because their decision alone can't bring about a large change. **We should be thinking about technology in new creative ways to bring people together to allow for this bottom-up action and bottom-up coordination that could accelerate this transition** to low-carbon energy systems."
+
+
+## Quotes about managing time and focus  
+**David Allen:** “You can do anything, but not everything.”  
+**Stephen Covey:** “Schedule your priorities.”  
