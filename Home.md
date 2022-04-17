@@ -13,3 +13,6 @@ Welcome to the ZinZen wiki!
 
 ## Quotes about goal orientation  
 **Jamie Mantzel:** "The more they do together, the less their differences matter, because they start seeing each other for what they can do instead of for what they can't. [...] This is something [...] that we've lost to a large degree in our modern culture. [...] **The times things have gone the best is when we were working on some goal together**, because then we would look at each other for what we can do, instead of what we can't."
+
+## Quotes about finding information  
+**Sergey Brin & Larry Page:** “Advertising funded search engines will be inherently biased towards the advertisers and away from the needs of consumers”  
