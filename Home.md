@@ -1,22 +1,26 @@
 Welcome to the ZinZen wiki!
 
-## Quotes about collective action
+## Quotes on collective action
 
 **Mark Burgess:** “How is it that we're so good at technology, and yet so poor at human cooperation?”  
  
 **Julia Trancik:** "Today we see more top-down decision happening. [...] In some other places these top-down policies don't seem to be the way things are moving. [...] Local policy makers are stepping in. [...] but they are covering a smaller area [...] they are representing smaller populations [...]. Then you have a bit more of a coordination challenge. But I don't think all is lost. I do think there are ways in which we could think about and be creative about finding ways to move forward with coordination - to incentivize coordination. **We can use software for [..] solving the collective action problem.** Many people individually would like to make a difference based on mass surveys [...]. Among people with all sorts of different backgrounds and you do see there are some common views. [...] There is a desire to protecting the environment. There is a desire to do something about this problem but each person can feel powerless because their decision alone can't bring about a large change. **We should be thinking about technology in new creative ways to bring people together to allow for this bottom-up action and bottom-up coordination that could accelerate this transition** to low-carbon energy systems."
 
-## Quotes about managing time and focus  
+## Quotes on managing time and focus  
 **David Allen:** “You can do anything, but not everything.”  
 **Stephen Covey:** “Schedule your priorities.”  
 
-## Quotes about goal orientation  
+## Quotes on goal orientation  
 **Jamie Mantzel:** "The more they do together, the less their differences matter, because they start seeing each other for what they can do instead of for what they can't. [...] This is something [...] that we've lost to a large degree in our modern culture. [...] **The times things have gone the best is when we were working on some goal together**, because then we would look at each other for what we can do, instead of what we can't."
 
-## Quotes about finding information  
+## Quotes on finding information  
 **Sergey Brin & Larry Page:** "Advertising funded search engines will be inherently biased towards the advertisers and away from the needs of consumers"  
 
-## Quotes about design  
+**Jamie Mantzel:**"Anytime you want to look up something that has to do with something that you can do for yourself, it's so hard to find anything. [...] You get a million things you could buy, you have to weed through a thousand pages to get this one little tidbit you can actually do yourself."  
+
+**Dave Snowden:**"The problem with digitization is that it's focused on what we can write down."  
+
+## Quotes on design  
 **John Gall:** "All complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time."
 
 ## Quotes on courage and passion  
@@ -28,8 +32,35 @@ Welcome to the ZinZen wiki!
 ## Quotes on resilience  
 **Nietzsche:**"Out of life's school of war—what doesn't kill me, makes me stronger."  
 
-## Quotes on independent though  
+**Dave Snowden:**"A resilient system is a system that survives with continuity of identity over time. Antifragile is just one way to achieve that and not the most effective. If you remove ambiguity from a system you destroy its ability to evolve."  
+
+## Quotes on independent thought  
 **Bertrand Russel:**"Most people would die sooner than think: in fact, they do so."
+
+**Dave Snowden:**"Three people talking is a balance."  
+
 
 ## Quotes on work  
 **Norm Kerth:**"Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand."
+
+## Quotes on the market power  
+**Senator John Sherman:**"If we will not endure a king as a political power, we should not endure a king over the production, transportation, and sale of any of the necessities of life."  
+
+**Carl Rhodes & Peter Bloom:**" what we are witnessing is the transfer of responsibility for public goods and services from democratic institutions to the wealthy, to be administered by an executive class."  
+  
+**Jordan Hall:**"We need more choices made at the human scale level. [...] If you do that the digital stuff becomes vastly less important."  
+
+## Quotes on paradigm shifts
+**Dave Snowden:**"You do need different language to express new concepts. [...] If you can identify when a system is ready to change, and enable people to achive that change locally, and you can share that knowledge horizontally, you get there. [...] Transcendence is an emergent  property of **doing things**. [...] The issue is distributed nodal control rather than distributed individual control. We need to think about identities not individuals, we need to think about agency at identity level."  
+
+## Quotes on holacracy
+**Dave Snowden:**" Holacracy is a truly disastrous form of bureaucracy. It's a computer programmer who doesn't want to exercise human judgement, writing a system so he won't have to do it."
+
+## Quotes on facilitating change  
+**Dave Snowden:**"One of the big issues at the moment is judgement and social judgement and social interaction. The peace and reconciliation we're working on is transgenerational localized: find things that are common to red and blue, get them to work on them together - don't talk about the problem.
+  
+You do in order to have a conversation.
+  
+[S02e1 derry girls]
+  
+The basic principle is you have to get people into small sacrifices in their proximate environment, so the dispositional state changes, so  they accept politicians to make wider changes as a whole. You don't start with a global change, you start with that hyperlocalized realization."
