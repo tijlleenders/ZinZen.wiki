@@ -16,3 +16,6 @@ Welcome to the ZinZen wiki!
 
 ## Quotes about finding information  
 **Sergey Brin & Larry Page:** “Advertising funded search engines will be inherently biased towards the advertisers and away from the needs of consumers”  
+
+## Quotes about design  
+**John Gall:** "All complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time."
