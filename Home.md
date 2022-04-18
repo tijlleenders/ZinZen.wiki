@@ -35,6 +35,9 @@ Welcome to the ZinZen wiki!
 
 **Dave Snowden:**"The problem with digitization is that it's focused on what we can write down."  
 
+## Quotes on meaning  
+**Mihaly Csikszentmihalyi:** "Creating meaning involves bringing order to the contents of the mind by integrating one’s actions into a unified flow experience."
+
 ## Quotes on design  
 **John Gall:** "All complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time."
 
