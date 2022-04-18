@@ -14,6 +14,8 @@ Welcome to the ZinZen wiki!
 ## Quotes on relaxation  
 **Pete Walker:** "Those who are repetitively traumatized in childhood however, often learn to survive by over-relying on the use of one or two of the 4F Reponses [(Fight, Flight, Freeze, Fawn)]. Fixation in any one 4F response not only delimits the ability to access all the others, but also severely impairs the individual’s ability to relax into an undefended state, circumscribing him in a very narrow, impoverished experience of life."  
 
+**Mihaly Csikszentmihalyi:** "Whether we are happy depends on inner harmony, not on the controls we are able to exert over the great forces of the universe."
+
 ## Quotes on managing time and focus  
 **David Allen:** “You can do anything, but not everything.”  
 **Stephen Covey:** “Schedule your priorities.”  
@@ -39,6 +41,8 @@ Welcome to the ZinZen wiki!
 
 ## Quotes on meaning  
 **Mihaly Csikszentmihalyi:** "Creating meaning involves bringing order to the contents of the mind by integrating one’s actions into a unified flow experience."
+
+**Mihaly Csikszentmihalyi:** "To overcome the anxieties and depressions of contemporary life, individuals must become independent of the social environment to the degree that they no longer respond exclusively in terms of its rewards and punishments. To achieve such autonomy, a person has to learn to provide rewards to herself. She has to develop the ability to find enjoyment and purpose regardless of external circumstances."
 
 ## Quotes on design  
 **John Gall:** "All complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time."
