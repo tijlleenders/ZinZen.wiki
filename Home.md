@@ -18,6 +18,9 @@ Welcome to the ZinZen wiki!
 **David Allen:** “You can do anything, but not everything.”  
 **Stephen Covey:** “Schedule your priorities.”  
 
+## Quotes on 'flow'  
+**Mihaly Csikszentmihalyi:** "The phenomenology of enjoyment has eight major components. When people reflect on how it feels when their experience is most positive, they mention at least one, and often all, of the following. First, **the experience usually occurs when we confront tasks we have a chance of completing**. Second, **we must be able to concentrate on what we are doing**. Third and fourth, the concentration is usually possible because **the task undertaken has clear goals** and **provides immediate feedback**. Fifth, **one acts with a deep but effortless involvement that removes from awareness the worries and frustrations of everyday life**. Sixth, enjoyable experiences **allow people to exercise a sense of control over their actions**. Seventh, concern for the self disappears, yet paradoxically the sense of self emerges stronger after the flow experience is over. Finally, **the sense of the duration of time is altered**; hours pass by in minutes, and minutes can stretch out to seem like hours. The combination of all these elements causes a sense of deep enjoyment that is so rewarding people feel that expending a great deal of energy is worthwhile simply to be able to feel it."
+
 ## Quotes on goal orientation  
 **Jamie Mantzel:** "The more they do together, the less their differences matter, because they start seeing each other for what they can do instead of for what they can't. [...] This is something [...] that we've lost to a large degree in our modern culture. [...] **The times things have gone the best is when we were working on some goal together**, because then we would look at each other for what we can do, instead of what we can't."
 
