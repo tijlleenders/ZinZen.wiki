@@ -28,6 +28,8 @@ Welcome to the ZinZen wiki!
 
 **Mihaly Csikszentmihalyi:** "Contrary to what we usually believe, moments like these, **the best moments in our lives**, are not the passive, receptive, relaxing times — although such experiences can also be enjoyable, if we have worked hard to attain them. The best moments **usually occur when a person’s body or mind is stretched to its limits in a voluntary effort to accomplish something difficult and worthwhile**."
 
+**Mihaly Csikszentmihalyi:** "When every aspiration is frustrated, a person still must seek a meaningful goal around which to organize the self. Then, even though that person is objectively a slave, subjectively he is free."
+
 ## Quotes on finding information  
 **Sergey Brin & Larry Page:** "Advertising funded search engines will be inherently biased towards the advertisers and away from the needs of consumers"  
 
