@@ -24,6 +24,8 @@ Welcome to the ZinZen wiki!
 ## Quotes on goal orientation  
 **Jamie Mantzel:** "The more they do together, the less their differences matter, because they start seeing each other for what they can do instead of for what they can't. [...] This is something [...] that we've lost to a large degree in our modern culture. [...] **The times things have gone the best is when we were working on some goal together**, because then we would look at each other for what we can do, instead of what we can't."
 
+**Mihaly Csikszentmihalyi:** "The optimal state of inner experience is one in which there is order in consciousness. This happens when psychic energy — or attention — is invested in realistic goals, and when skills match the opportunities for action. **The pursuit of a goal brings order in awareness** because a person must concentrate attention on the task at hand and momentarily forget everything else."
+
 ## Quotes on finding information  
 **Sergey Brin & Larry Page:** "Advertising funded search engines will be inherently biased towards the advertisers and away from the needs of consumers"  
 
