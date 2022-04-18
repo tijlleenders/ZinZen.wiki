@@ -1,5 +1,10 @@
 Welcome to the ZinZen wiki!
 
+## Quotes on courage and passion  
+**Mark Twain:** "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do. So throw off the bowlines. Sail away from the safe harbor. Catch the trade winds in your sails. Explore. Dream. Discover."
+
+**Rober M. Pirsig:** "You are never dedicated to something you have complete confidence in. No one is fanatically shouting that the sun is going to rise tomorrow. They _know_ it's going to rise tomorrow. When people are fanatically dedicated to political or religious faiths or any other kinds of dogmas or goals, it's always because these dogmas or goals are in doubt."
+
 ## Quotes on collective action
 
 **Mark Burgess:** “How is it that we're so good at technology, and yet so poor at human cooperation?”  
@@ -22,9 +27,6 @@ Welcome to the ZinZen wiki!
 
 ## Quotes on design  
 **John Gall:** "All complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time."
-
-## Quotes on courage and passion  
-**Mark Twain:** "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do. So throw off the bowlines. Sail away from the safe harbor. Catch the trade winds in your sails. Explore. Dream. Discover. "
 
 ## Quotes on parenthood  
 **James Baldwin:**"Children have never been very good at listening to their elders, but they have never failed to imitate them. They must, they have no other models."  
