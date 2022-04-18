@@ -26,6 +26,8 @@ Welcome to the ZinZen wiki!
 
 **Mihaly Csikszentmihalyi:** "The optimal state of inner experience is one in which there is order in consciousness. This happens when psychic energy — or attention — is invested in realistic goals, and when skills match the opportunities for action. **The pursuit of a goal brings order in awareness** because a person must concentrate attention on the task at hand and momentarily forget everything else."
 
+**Mihaly Csikszentmihalyi:** "Contrary to what we usually believe, moments like these, **the best moments in our lives**, are not the passive, receptive, relaxing times — although such experiences can also be enjoyable, if we have worked hard to attain them. The best moments **usually occur when a person’s body or mind is stretched to its limits in a voluntary effort to accomplish something difficult and worthwhile**."
+
 ## Quotes on finding information  
 **Sergey Brin & Larry Page:** "Advertising funded search engines will be inherently biased towards the advertisers and away from the needs of consumers"  
 
