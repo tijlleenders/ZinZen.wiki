@@ -92,3 +92,6 @@ The basic principle is you have to get people into small sacrifices in their pro
 
 ## Quotes on progress  
 **Alfred North Whitehead:**"Civilization advances by extending the number of operations we can perform without thinking about them."
+
+## Quotes on identity  
+**Frida Kirchway:**:"We face a choice between one world or none."
