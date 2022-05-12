@@ -82,7 +82,8 @@ Welcome to the ZinZen wiki!
 **Dave Snowden:**"One of the big issues at the moment is judgement and social judgement and social interaction. The peace and reconciliation we're working on is transgenerational localized: find things that are common to red and blue, get them to work on them together - don't talk about the problem.
   
 You do in order to have a conversation.
-  
 [S02e1 derry girls]
   
 The basic principle is you have to get people into small sacrifices in their proximate environment, so the dispositional state changes, so  they accept politicians to make wider changes as a whole. You don't start with a global change, you start with that hyperlocalized realization."
+
+**Alice Walker:**"The most common way people give uo their power is by thinking they don't have any."
