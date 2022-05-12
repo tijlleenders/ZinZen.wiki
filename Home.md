@@ -89,3 +89,6 @@ You do in order to have a conversation.
 The basic principle is you have to get people into small sacrifices in their proximate environment, so the dispositional state changes, so  they accept politicians to make wider changes as a whole. You don't start with a global change, you start with that hyperlocalized realization."
 
 **Alice Walker:**"The most common way people give uo their power is by thinking they don't have any."
+
+## Quotes on progress  
+**Alfred North Whitehead:**"Civilization advances by extending the number of operations we can perform without thinking about them."
