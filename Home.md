@@ -1,5 +1,14 @@
 Welcome to the ZinZen wiki!
 
+## Hard problems in open collaboration that need solutions
+- How to find the right people and ideas to connect with?
+- How to trust each other to live up to expectations (we need to trust - it's cheaper)?
+- Build capital (pledge time / money / knowledge)?
+- How to distribute value created?
+- How to organize ourselves (coordinate time/actions)?
+- How to discover the right context for suggestions?
+- How to remain anonymous while paying? (foundation / trust / intermediary / restrict to certain area)?
+
 ## Quotes on courage and passion  
 **Mark Twain:** "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do. So throw off the bowlines. Sail away from the safe harbor. Catch the trade winds in your sails. Explore. Dream. Discover."
 
