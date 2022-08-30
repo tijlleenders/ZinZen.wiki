@@ -20,9 +20,10 @@ When present?
   - ... other cases that don't have to be implemented unless specified here
 Value? X = number of hours
 
-**due**
-Shown as 'Due date (@Y)'
-Stored as Datetime
+**due** or **by**  
+Synomym: Wherever 'due' is mentioned 'by' can be substituted  
+Shown as 'Due date (@Y)'  
+Stored as Datetime  
 When present?
 - Whenever a due + date is detected or date without start/due before is detected
   - 'Deliver report 12/3' for 12th of March at end of day (midnight)
