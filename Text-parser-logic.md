@@ -28,8 +28,8 @@ When present?
 - Whenever a due + date is detected or date without start/due before is detected
   - 'Deliver report 12/3' for 12th of March at end of day (midnight)
   - 'due 12/3' for 12th of March at end of day (midnight)
-  - 'today' for due date today at end of day (midnight)
-  - 'tomorrow' for for tomorrow at end of day (midnight)
+  - ('due'/'by') 'today' for due date today at end of day (midnight)
+  - ('due'/'by') 'tomorrow' for for tomorrow at end of day (midnight)
   - 'due tomorrow' for tomorrow at end of day (midnight)
   - 'due tomorrow @15' for tomorrow at end of day (midnight)
   - 'due Tuesday' for the coming Tuesday at end of day (midnight)
