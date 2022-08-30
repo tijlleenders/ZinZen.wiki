@@ -20,7 +20,7 @@ When present?
   - ... other cases that don't have to be implemented unless specified here
 Value? X = number of hours
 
-**due** or **by**  
+**due**   
 Synomym: Wherever 'due' is mentioned 'by' can be substituted  
 Shown as 'Due date (@Y)'  
 Stored as Datetime  
