@@ -25,6 +25,9 @@ Welcome to the ZinZen wiki!
 
 **Mihaly Csikszentmihalyi:** "Whether we are happy depends on inner harmony, not on the controls we are able to exert over the great forces of the universe."
 
+**Brother David Steindl-Rast:** “We are never more than one grateful thought away from peace of heart.”
+
+
 ## Quotes on managing time and focus  
 **David Allen:** “You can do anything, but not everything.”  
 **Stephen Covey:** “Schedule your priorities.”  
