@@ -1,9 +1,10 @@
 Welcome to the ZinZen wiki!
 
 ## Hard problems in open collaboration that need solutions
-- How to find the right people and ideas to connect with?
+- How to find the right people and ideas to connect with?  
 - How to trust each other to live up to expectations (we need to trust - it's cheaper)?
-- Build capital (pledge time / money / knowledge)?
+- Build capital (pledge time / money / knowledge)?  
+  "We need more tools than there are business models for." - Chris Alfano / Code for Philly  
 - How to distribute value created?
 - How to organize ourselves (coordinate time/actions)?
 - How to discover the right context for suggestions?
