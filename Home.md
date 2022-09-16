@@ -61,6 +61,8 @@ Welcome to the ZinZen wiki!
 ## Quotes on design  
 **John Gall:** "All complex systems that work evolved from simpler systems that worked. If you want to build a complex system that works, build a simpler system first, and then improve it over time."
 
+**David Dylan Thomas:** "You get the conversation you design for."  
+
 ## Quotes on parenthood  
 **James Baldwin:**"Children have never been very good at listening to their elders, but they have never failed to imitate them. They must, they have no other models."  
 
