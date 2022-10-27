@@ -80,6 +80,11 @@ Welcome to the ZinZen wiki!
 ## Quotes on work  
 **Norm Kerth:**"Regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills and abilities, the resources available, and the situation at hand."
 
+
+## Quotes on force  
+**Lewis Mumford:**"The most powerful dehumanizing machine is not technology but the social machine, i.e. the formation of power structures to make humans emulate command structures to make pyramids and skyscrapers..."
+
+
 ## Quotes on the market power  
 **Senator John Sherman:**"If we will not endure a king as a political power, we should not endure a king over the production, transportation, and sale of any of the necessities of life."  
 
