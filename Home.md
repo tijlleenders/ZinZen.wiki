@@ -97,7 +97,10 @@ Welcome to the ZinZen wiki!
 **Jessica Joy Kerr:**"The people can move themselves. They can naturally find places where their values align and they can contribute because we all want to contribute - if we have the opportunity and the safety to do that."
 
 ## Quotes on paradigm shifts
-**Dave Snowden:**"You do need different language to express new concepts. [...] If you can identify when a system is ready to change, and enable people to achive that change locally, and you can share that knowledge horizontally, you get there. [...] Transcendence is an emergent  property of **doing things**. [...] The issue is distributed nodal control rather than distributed individual control. We need to think about identities not individuals, we need to think about agency at identity level."  
+**Dave Snowden:**"You do need different language to express new concepts. [...] If you can identify when a system is ready to change, and enable people to achive that change locally, and you can share that knowledge horizontally, you get there. [...] Transcendence is an emergent  property of **doing things**. [...] The issue is distributed nodal control rather than distributed individual control. We need to think about identities not individuals, we need to think about agency at identity level." 
+  
+**The guy from 'The art of life':** "What the whole culture needs right now is how to find wealth without needing to exploit everything."  
+ 
 
 ## Quotes on holacracy
 **Dave Snowden:**" Holacracy is a truly disastrous form of bureaucracy. It's a computer programmer who doesn't want to exercise human judgement, writing a system so he won't have to do it."
