@@ -143,3 +143,7 @@ Remember to hold hands and cherish the moment for someday that person might not 
 
 ## Quotes on identity  
 **Frida Kirchway:**:"We face a choice between one world or none."
+
+
+## Quotes on currency  
+**Tijl Leenders:**: "The devious genius of currency is that it represents wealth - but doesn't store wealth. When we choose to get paid for our work in fiat currency - we get paid in shares of an organization that - on average - always has a decreasing value per share due to an ever increasing money supply. This forces us to spend always spend money - whether we hold on to it or not."
