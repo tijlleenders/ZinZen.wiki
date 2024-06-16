@@ -76,6 +76,10 @@ This has been my life. I have found it worth living, and would gladly live it ag
 
 **David Dylan Thomas:** "You get the conversation you design for."  
 
+**Havoc Pennington:** "A traditional free software application is configurable so that it has the union of all features anyone's ever seen in any equivalent application on any other historical platform. Or even configurable to be the union of all applications that anyone's ever seen on any historical platform ([Emacs](https://en.wikipedia.org/wiki/Emacs) *cough*).
+
+Does this hurt anything? Yes it does. It turns out that preferences have a cost. [..] [E]ach one has a price, and you have to carefully consider its value. Many users and developers don't understand this, and end up with a lot of cost and little value for their preferences dollar."
+
 ## Quotes on parenthood  
 **James Baldwin:**"Children have never been very good at listening to their elders, but they have never failed to imitate them. They must, they have no other models."  
 
